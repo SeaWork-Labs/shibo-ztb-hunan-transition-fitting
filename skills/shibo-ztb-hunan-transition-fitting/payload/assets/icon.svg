@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024">
+  <!-- 折角标书页底座 -->
+  <rect x="48" y="48" width="928" height="928" rx="70" fill="#1f2d3d"/>
+  <polygon points="864,48 976,48 976,160" fill="#2b3e52"/>
+  <line x1="864" y1="48" x2="976" y2="160" stroke="#ffffff" stroke-width="3"/>
+  <!-- ① 阶梯过渡接头：小径管 + 六角螺母 + 大径管 -->
+  <rect x="190" y="520" width="230" height="80" rx="8" fill="#f4f6f8"/>
+  <rect x="600" y="500" width="234" height="120" rx="8" fill="#f4f6f8"/>
+  <!-- 金色螺纹（左小径 / 右大径） -->
+  <rect x="240" y="520" width="10" height="80" fill="#d4a017"/>
+  <rect x="290" y="520" width="10" height="80" fill="#d4a017"/>
+  <rect x="340" y="520" width="10" height="80" fill="#d4a017"/>
+  <rect x="650" y="500" width="12" height="120" fill="#d4a017"/>
+  <rect x="705" y="500" width="12" height="120" fill="#d4a017"/>
+  <rect x="760" y="500" width="12" height="120" fill="#d4a017"/>
+  <!-- 六角螺母（浅色） -->
+  <polygon points="512,450 417,505 417,615 512,670 607,615 607,505" fill="#f4f6f8"/>
+  <!-- 金色中心通孔 -->
+  <circle cx="512" cy="560" r="34" fill="#d4a017"/>
+  <!-- 金色地平线 -->
+  <rect x="64" y="876" width="896" height="20" rx="10" fill="#d4a017"/>
+</svg>
